@@ -99,10 +99,7 @@ Open: http://localhost:8501
 Edit `.env`:
 
 ```env
-LLM_MODEL=mistralai/mistral-7b-instruct   # default (free)
-LLM_MODEL=google/gemma-3-27b-it           # free
-LLM_MODEL=deepseek/deepseek-r1            # free
-LLM_MODEL=openai/gpt-4o-mini              # paid
+LLM_MODEL=openai/gpt-4o-mini               
 ```
 
 Restart backend after changing. No code edits needed.
